@@ -1,0 +1,8 @@
+langchain
+langchain-community
+langgraph
+langchain-ollama
+pandas
+matplotlib
+seaborn
+html5lib
