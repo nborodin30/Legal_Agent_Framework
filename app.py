@@ -73,7 +73,7 @@ with tab_single:
             Seg --> SUB
             Seg --> AUTH
 
-            DPO --> Critic{Critic / Auditor}
+            DPO --> Critic{Critic / Auditor}git
             SUB --> Critic
             AUTH --> Critic
 
